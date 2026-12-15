@@ -28,21 +28,33 @@
     .project-diagram.aplus{background:#f2f4ea}
     .project-diagram.oneai{background:#f4eee8}
     .project-diagram.experiments{background:#eceef5}
+    .project-diagram text{font-family:system-ui,sans-serif}
+    .project-diagram .math-label{font-family:Georgia,serif;font-style:italic}
     @media(prefers-reduced-motion:no-preference){
-      .project-diagram .project-trace{
-        animation:project-trace 4.8s ease-in-out infinite var(--teaching-play-state)
+      .project-diagram [data-stage],.project-diagram .demo-triangle,.project-diagram .demo-altitude{
+        animation-duration:7.2s;
+        animation-timing-function:ease-out;
+        animation-iteration-count:infinite;
+        animation-play-state:var(--teaching-play-state)
       }
-      .project-diagram .project-step{
-        animation:project-step 4.8s ease-in-out var(--step-delay,0s) infinite var(--teaching-play-state)
-      }
+      .project-diagram [data-stage="1"]{animation-name:demo-stage-one}
+      .project-diagram [data-stage="2"]{animation-name:demo-stage-two}
+      .project-diagram [data-stage="3"]{animation-name:demo-stage-three}
+      .project-diagram [data-stage="4"]{animation-name:demo-stage-four}
+      .project-diagram .demo-triangle{animation-name:demo-draw-triangle}
+      .project-diagram .demo-altitude{animation-name:demo-draw-altitude}
     }
-    @keyframes project-trace{
-      0%,8%,60%,100%{opacity:.8;stroke-dasharray:1;stroke-dashoffset:0}
-      18%,24%{opacity:0;stroke-dasharray:1;stroke-dashoffset:1}
+    @keyframes demo-stage-one{0%,3%{opacity:0}10%,100%{opacity:1}}
+    @keyframes demo-stage-two{0%,24%{opacity:0}31%,100%{opacity:1}}
+    @keyframes demo-stage-three{0%,45%{opacity:0}52%,100%{opacity:1}}
+    @keyframes demo-stage-four{0%,64%{opacity:0}71%,100%{opacity:1}}
+    @keyframes demo-draw-triangle{
+      from{stroke-dasharray:1;stroke-dashoffset:1}
+      21%,100%{stroke-dasharray:1;stroke-dashoffset:0}
     }
-    @keyframes project-step{
-      0%,8%,60%,100%{opacity:1}
-      22%,37%{opacity:.4}
+    @keyframes demo-draw-altitude{
+      0%,25%{stroke-dasharray:1;stroke-dashoffset:1}
+      44%,100%{stroke-dasharray:1;stroke-dashoffset:0}
     }
     .project-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
     .project-actions button{font:inherit;font-size:12px;color:var(--blue);padding:3px 0;border:0;border-bottom:1px solid #aeb6e7;background:none;cursor:pointer}
@@ -175,30 +187,120 @@
               </div>
             </a>
             <a class="project" href="https://github.com/HaoranXIONG-edu/sketchpad-mcp" target="_blank" rel="noopener noreferrer"><div class="project-visual project-diagram project-motion sketchpad" aria-hidden="true">
-                <svg focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
-                <rect width="1200" height="760" fill="#f4f0e8"/><rect x="38" y="38" width="1124" height="684" rx="18" fill="#fffdf8" stroke="#d8cbb9" stroke-width="3"/>
-                <text x="78" y="98" font-family="Arial,sans-serif" font-size="22" letter-spacing="4" fill="#b24729">SKETCHPAD MCP</text><text x="78" y="132" font-family="Arial,sans-serif" font-size="16" fill="#756e65">Natural language operations for editable geometry</text>
-                <rect x="78" y="185" width="680" height="425" rx="12" fill="#fbfaf6" stroke="#d8cbb9" stroke-width="2"/><path d="M120 540H710M160 560V220" stroke="#9e978c" stroke-width="2"/><g stroke="#e2ddd5" stroke-width="1"><path d="M220 220V560M280 220V560M340 220V560M400 220V560M460 220V560M520 220V560M580 220V560M640 220V560"/><path d="M160 280H710M160 340H710M160 400H710M160 460H710M160 520H710"/></g><path d="M245 470L420 285L610 470Z" fill="#f3d8cd" stroke="#b24729" stroke-width="5"/><path d="M420 285V470" stroke="#3047c7" stroke-width="4" stroke-dasharray="10 9"/><path class="project-trace" pathLength="1" d="M420 285V470H440M420 450H440V470" fill="none" stroke="#3047c7" stroke-width="4"/><circle cx="245" cy="470" r="10" fill="#b24729"/><circle cx="420" cy="285" r="10" fill="#b24729"/><circle cx="610" cy="470" r="10" fill="#b24729"/><text x="226" y="500" font-family="Arial,sans-serif" font-size="18" fill="#b24729">A</text><text x="414" y="260" font-family="Arial,sans-serif" font-size="18" fill="#b24729">B</text><text x="612" y="500" font-family="Arial,sans-serif" font-size="18" fill="#b24729">C</text>
-                <rect x="810" y="185" width="312" height="425" rx="12" fill="#fff7f2" stroke="#e2b7a7" stroke-width="2"/><text x="845" y="232" font-family="monospace" font-size="15" fill="#b24729">MCP OPERATION</text><text x="845" y="275" font-family="Arial,sans-serif" font-size="17" fill="#171b2d">“Construct a</text><text x="845" y="303" font-family="Arial,sans-serif" font-size="17" fill="#171b2d">perpendicular from</text><text x="845" y="331" font-family="Arial,sans-serif" font-size="17" fill="#171b2d">B to AC.”</text><path d="M845 365H1085" stroke="#e2b7a7"/><g class="project-step" style="--step-delay:0s"><text x="845" y="406" font-family="monospace" font-size="14" fill="#756e65">✓ window observed</text></g><g class="project-step" style="--step-delay:0.25s"><text x="845" y="438" font-family="monospace" font-size="14" fill="#756e65">✓ object created</text></g><g class="project-step" style="--step-delay:0.5s"><text x="845" y="470" font-family="monospace" font-size="14" fill="#756e65">✓ geometry editable</text></g><rect x="845" y="520" width="198" height="42" rx="21" fill="#b24729"/><text x="880" y="547" font-family="Arial,sans-serif" font-size="15" fill="#fff">RUN WORKFLOW</text></svg>
+                <svg viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                  <defs>
+                    <pattern id="sketchpad-grid" width="23" height="23" patternUnits="userSpaceOnUse">
+                      <path d="M23 0H0V23" fill="none" stroke="#e9e0d4"/>
+                    </pattern>
+                  </defs>
+                  <rect x="26" y="28" width="628" height="344" rx="17" fill="#fffaf2" stroke="#d9cdbd" stroke-width="2"/>
+                  <rect x="46" y="75" width="360" height="265" rx="8" fill="url(#sketchpad-grid)" stroke="#e9e0d4"/>
+                  <text x="46" y="58" fill="#713c2a" font-size="18" font-weight="700">Geometric construction</text>
+                  <path class="demo-triangle" pathLength="1" d="M91 287 213 115 367 287Z" fill="none" stroke="#b24729" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <g data-stage="1" fill="#853c29" font-size="21">
+                    <g class="math-label"><text x="77" y="310">A</text><text x="201" y="105">B</text><text x="367" y="310">C</text></g>
+                    <circle cx="91" cy="287" r="4.5"/><circle cx="213" cy="115" r="4.5"/><circle cx="367" cy="287" r="4.5"/>
+                  </g>
+                  <path class="demo-altitude" pathLength="1" d="M213 115V287" stroke="#4258bf" stroke-width="4" stroke-linecap="round"/>
+                  <g data-stage="3" fill="#3147a7" stroke="#3147a7">
+                    <path d="M213 269H231V287" fill="none" stroke-width="2.5"/>
+                    <circle cx="213" cy="287" r="4"/>
+                    <text class="math-label" x="205" y="310" font-size="20" stroke="none">D</text>
+                  </g>
+                  <g fill="#382a25" font-size="18" font-weight="600">
+                    <g data-stage="1"><text x="431" y="115">Draw triangle ABC</text><path d="M432 133H624" stroke="#e9d9cc"/></g>
+                    <g data-stage="2"><text x="431" y="172">Drop a perpendicular</text><text x="431" y="198" fill="#6c5044" font-size="16" font-weight="400">From B to side AC</text></g>
+                    <g data-stage="3"><rect x="431" y="231" width="194" height="59" rx="9" fill="#e9edfd"/><text x="447" y="267" fill="#3147a7">BD ⟂ AC at D</text></g>
+                  </g>
+                </svg>
               </div><div class="project-body"><div class="project-top"><span>PROJECT 02 · PYTHON</span><span>↗</span></div><h3>Sketchpad MCP</h3><p>An MCP workflow for Windows Geometry Sketchpad 5.06, connecting natural-language instructions with editable geometry and classroom-ready operations.</p><div class="project-meta"><span>AI tools</span><span class="project-cta">Open project ↗</span></div></div></a>
             <a class="project" href="https://www.aplusedu.top" target="_blank" rel="noopener noreferrer"><div class="project-visual project-diagram project-motion aplus" aria-hidden="true">
-                <svg focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
-                <rect width="1200" height="760" fill="#f2f4ea"/><rect x="38" y="38" width="1124" height="684" rx="18" fill="#fff" stroke="#cbd4bf" stroke-width="3"/>
-                <text x="78" y="98" font-family="Arial,sans-serif" font-size="22" letter-spacing="4" fill="#5d7248">A PLUS MATHEMATICS</text><text x="78" y="132" font-family="Arial,sans-serif" font-size="16" fill="#68715e">A visual workspace for daily mathematics learning</text>
-                <path d="M600 290L355 420M600 290L845 420M600 290L600 500M355 420L250 570M355 420L600 500M845 420L950 570M845 420L600 500" fill="none" stroke="#8da675" stroke-width="4"/><path class="project-trace" pathLength="1" d="M600 290 355 420 250 570M600 290 845 420 950 570M600 290V500" fill="none" stroke="#4d773f" stroke-width="7" stroke-linecap="round"/><g fill="#fff" stroke="#71905b" stroke-width="4"><circle cx="600" cy="290" r="66"/><circle cx="355" cy="420" r="54"/><circle cx="845" cy="420" r="54"/><circle cx="250" cy="570" r="42"/><circle cx="600" cy="500" r="54"/><circle cx="950" cy="570" r="42"/></g><g font-family="Arial,sans-serif" text-anchor="middle" fill="#3f4c38"><text x="600" y="285" font-size="18">TODAY</text><text x="600" y="310" font-size="14">daily task</text><g class="project-step" style="--step-delay:0s"><text x="355" y="415" font-size="16">函数</text></g><text x="355" y="438" font-size="13">concept</text><g class="project-step" style="--step-delay:0.25s"><text x="845" y="415" font-size="16">几何</text></g><text x="845" y="438" font-size="13">diagram</text><g class="project-step" style="--step-delay:0.5s"><text x="250" y="575" font-size="14">practice</text></g><g class="project-step" style="--step-delay:0.75s"><text x="600" y="505" font-size="14">review</text></g><g class="project-step" style="--step-delay:1s"><text x="950" y="575" font-size="14">share</text></g></g><rect x="78" y="625" width="1044" height="1" fill="#cbd4bf"/><text x="78" y="666" font-family="monospace" font-size="14" fill="#68715e">LEARN  ·  PRACTICE  ·  EXPLAIN  ·  REFLECT</text></svg>
+                <svg viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                  <rect x="26" y="32" width="628" height="336" rx="17" fill="#fafcf5" stroke="#c8d4b9" stroke-width="2"/>
+                  <text x="48" y="72" fill="#385431" font-size="20" font-weight="700">Daily mathematics practice</text>
+                  <g fill="#fff" stroke="#d5dec9" stroke-width="2">
+                    <rect x="48" y="101" width="178" height="223" rx="12"/><rect x="251" y="101" width="178" height="223" rx="12"/><rect x="454" y="101" width="178" height="223" rx="12"/>
+                  </g>
+                  <g fill="#45623a" font-size="18" font-weight="700">
+                    <text x="64" y="138">Daily task</text><text x="267" y="138">Practice</text><text x="470" y="138">Review</text>
+                  </g>
+                  <g data-stage="1" fill="#253f28">
+                    <rect x="63" y="164" width="148" height="56" rx="8" fill="#edf4e3"/>
+                    <text class="math-label" x="137" y="200" text-anchor="middle" font-size="26">y = 2x + 1</text>
+                    <text x="64" y="254" font-size="16">Find y when x = 2.</text>
+                  </g>
+                  <g data-stage="2" fill="#253f28">
+                    <path d="M227 212H246m-6-6 6 6-6 6" fill="none" stroke="#61804d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text class="math-label" x="267" y="198" font-size="23">y = 2 × 2 + 1</text>
+                    <path d="M267 220H407" stroke="#d5dec9" stroke-width="2"/>
+                    <text class="math-label" x="267" y="257" font-size="25">y = 5</text>
+                  </g>
+                  <g data-stage="3">
+                    <path d="M430 212H449m-6-6 6 6-6 6" fill="none" stroke="#61804d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M477 271H612M503 286V166" fill="none" stroke="#aab8a4" stroke-width="2"/>
+                    <path d="M479 282 591 176" fill="none" stroke="#537741" stroke-width="3.5" stroke-linecap="round"/>
+                    <path d="M552 213V271M503 213H552" fill="none" stroke="#8d9f83" stroke-dasharray="4 4"/>
+                    <circle cx="552" cy="213" r="5" fill="#537741"/>
+                    <text x="560" y="223" fill="#385431" font-size="16">(2, 5)</text>
+                    <text x="470" y="307" fill="#385431" font-size="15">Check it on the graph.</text>
+                  </g>
+                </svg>
               </div><div class="project-body"><div class="project-top"><span>PROJECT 03 · WEB PLATFORM</span><span>↗</span></div><h3>A Plus Mathematics</h3><p>An education platform and daily-task system for organizing practice, explanations, and reusable mathematics learning resources.</p><div class="project-meta"><span>Education</span><span class="project-cta">Visit platform ↗</span></div></div></a>
             <a class="project" href="https://www.peiyuzhineng.com/" target="_blank" rel="noopener noreferrer"><div class="project-visual project-diagram project-motion oneai" aria-hidden="true">
-                <svg focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
-                <rect width="1200" height="760" fill="#f4eee8"/><rect x="38" y="38" width="1124" height="684" rx="18" fill="#fff" stroke="#dfcfc1" stroke-width="3"/>
-                <text x="78" y="98" font-family="Arial,sans-serif" font-size="22" letter-spacing="4" fill="#b24729">ONEAI · AI FOR EDUCATION</text><text x="78" y="132" font-family="Arial,sans-serif" font-size="16" fill="#786d66">Draft, review, explain — with the teacher in the loop</text>
-                <rect x="78" y="190" width="480" height="395" rx="12" fill="#fbfaf8" stroke="#e3d8d1"/><text x="112" y="235" font-family="Arial,sans-serif" font-size="18" fill="#171b2d">STUDENT WORK</text><rect x="112" y="270" width="412" height="110" rx="8" fill="#fff" stroke="#ddd2cb"/><text x="136" y="315" font-family="Georgia,serif" font-size="19" fill="#3d4655">f(x) = x² − 6x + 5</text><text x="136" y="350" font-family="Arial,sans-serif" font-size="14" fill="#858b9b">Show the reasoning step by step</text><rect x="112" y="425" width="190" height="42" rx="21" fill="#f5e6dd"/><text x="150" y="452" font-family="Arial,sans-serif" font-size="14" fill="#b24729">AI draft hint</text><rect x="320" y="425" width="204" height="42" rx="21" fill="#fff" stroke="#b24729"/><text x="363" y="452" font-family="Arial,sans-serif" font-size="14" fill="#b24729">Teacher review</text>
-                <rect x="620" y="190" width="502" height="395" rx="12" fill="#fffaf7" stroke="#e3d8d1"/><text x="654" y="235" font-family="Arial,sans-serif" font-size="18" fill="#171b2d">REVIEW &amp; FEEDBACK</text><g font-family="Arial,sans-serif" font-size="15" fill="#3d4655"><g class="project-step" style="--step-delay:0s"><rect x="644" y="262" width="445" height="34" rx="6" fill="#f3ded1"/></g><text x="654" y="285">01  Formula setup</text><text x="1020" y="285" fill="#5d966d">2 / 2</text><g class="project-step" style="--step-delay:0.25s"><rect x="644" y="317" width="445" height="34" rx="6" fill="#f3ded1"/></g><text x="654" y="340">02  Vertex reasoning</text><text x="1020" y="340" fill="#5d966d">2 / 2</text><g class="project-step" style="--step-delay:0.5s"><rect x="644" y="372" width="445" height="34" rx="6" fill="#f3ded1"/></g><text x="654" y="395">03  Minimum value</text><text x="1020" y="395" fill="#b24729">0 / 3</text></g><path d="M654 430H1085M654 470H1085M654 510H1085" stroke="#eaded4" stroke-width="2"/><text x="654" y="550" font-family="monospace" font-size="14" fill="#786d66">explain  ·  check  ·  decide</text></svg>
+                <svg viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                  <rect x="26" y="28" width="628" height="344" rx="17" fill="#fffaf6" stroke="#e1cfc2" stroke-width="2"/>
+                  <text x="47" y="64" fill="#853c29" font-size="20" font-weight="700">Grading and feedback</text>
+                  <rect x="47" y="87" width="239" height="260" rx="11" fill="#fff" stroke="#eadbd1" stroke-width="2"/>
+                  <rect x="301" y="87" width="332" height="260" rx="11" fill="#fff" stroke="#eadbd1" stroke-width="2"/>
+                  <g fill="#5f3a2d" font-size="18" font-weight="700"><text x="64" y="123">Student work</text><text x="319" y="123">Rubric review</text></g>
+                  <g data-stage="1" fill="#392c28">
+                    <text x="64" y="164" font-size="16">Find the minimum value.</text>
+                    <text class="math-label" x="64" y="204" font-size="21">f(x) = x² − 6x + 5</text>
+                    <text class="math-label" x="64" y="241" font-size="21">= (x − 3)² − 4</text>
+                    <text class="math-label" x="64" y="278" font-size="21">Vertex: (3, −4)</text>
+                  </g>
+                  <g data-stage="2" fill="#31523d" font-size="16">
+                    <rect x="318" y="140" width="298" height="33" rx="6" fill="#e8f1e8"/>
+                    <rect x="318" y="178" width="298" height="33" rx="6" fill="#e8f1e8"/>
+                    <text x="330" y="162">Completes the square</text><text x="605" y="162" text-anchor="end" font-weight="700">2 / 2</text>
+                    <text x="330" y="200">Identifies the vertex</text><text x="605" y="200" text-anchor="end" font-weight="700">2 / 2</text>
+                  </g>
+                  <g data-stage="3" fill="#853c29" font-size="16">
+                    <rect x="318" y="216" width="298" height="33" rx="6" fill="#f7e5db"/>
+                    <text x="330" y="238">States the minimum value</text><text x="605" y="238" text-anchor="end" font-weight="700">0 / 3</text>
+                  </g>
+                  <g data-stage="4" fill="#653828">
+                    <path d="M319 264H615" stroke="#eadbd1"/>
+                    <text x="328" y="289" font-size="15" font-weight="700">Feedback for teacher review</text>
+                    <text x="328" y="319" font-size="17">Now state the minimum: f(3) = −4.</text>
+                  </g>
+                </svg>
               </div><div class="project-body"><div class="project-top"><span>PROJECT 04 · CONTRIBUTOR</span><span>↗</span></div><h3>OneAI</h3><p>Contributing to an AI education product that helps teachers create, review, and improve learning materials while keeping people in the decision seat.</p><div class="project-meta"><span>AI education</span><span class="project-cta">Visit OneAI ↗</span></div></div></a>
             <a class="project" href="https://github.com/HaoranXIONG-edu" target="_blank" rel="noopener noreferrer"><div class="project-visual project-diagram project-motion experiments" aria-hidden="true">
-                <svg focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
-                <rect width="1200" height="760" fill="#eceef5"/><rect x="38" y="38" width="1124" height="684" rx="18" fill="#fff" stroke="#cfd4e5" stroke-width="3"/>
-                <text x="78" y="98" font-family="Arial,sans-serif" font-size="22" letter-spacing="4" fill="#44508e">SMALL TOOLS · PROTOTYPES · NOTES</text><text x="78" y="132" font-family="Arial,sans-serif" font-size="16" fill="#6a7186">A working shelf for ideas that are still becoming</text>
-                <rect x="78" y="190" width="1044" height="360" rx="14" fill="#171b2d"/><circle cx="112" cy="225" r="6" fill="#6d7bd4"/><circle cx="135" cy="225" r="6" fill="#b7bfdc"/><circle cx="158" cy="225" r="6" fill="#b7bfdc"/><g font-family="monospace" font-size="23"><g class="project-step" style="--step-delay:0s"><text x="115" y="300" fill="#91a0ff">$</text><text x="145" y="300" fill="#fff">build a useful experiment</text></g><g class="project-step" style="--step-delay:0.25s"><text x="115" y="350" fill="#91a0ff">&gt;</text><text x="145" y="350" fill="#b7bfdc">parse lesson structure</text></g><g class="project-step" style="--step-delay:0.5s"><text x="115" y="400" fill="#91a0ff">&gt;</text><text x="145" y="400" fill="#b7bfdc">render interactive view</text></g><g class="project-step" style="--step-delay:0.75s"><text x="115" y="450" fill="#91a0ff">✓</text><text x="145" y="450" fill="#8fd1b8">ready to share</text></g></g><rect x="78" y="600" width="220" height="42" rx="21" fill="#44508e"/><text x="118" y="627" font-family="Arial,sans-serif" font-size="14" fill="#fff">KEEP EXPLORING</text></svg>
+                <svg viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                  <rect x="26" y="29" width="628" height="342" rx="17" fill="#f7f8fd" stroke="#cfd4e5" stroke-width="2"/>
+                  <text x="47" y="67" font-size="20" font-weight="700" fill="#364477">From idea to prototype</text>
+                  <rect x="47" y="90" width="264" height="252" rx="11" fill="#222b47"/>
+                  <rect x="325" y="90" width="308" height="252" rx="11" fill="#fff" stroke="#dbe1f0" stroke-width="2"/>
+                  <text x="343" y="123" font-weight="700" font-size="17" fill="#364477">Slope slider prototype</text>
+                  <g font-size="17" font-weight="600">
+                    <g data-stage="1"><text x="65" y="146" fill="#aab8ff">Idea</text><text x="65" y="173" fill="#fff">Show how slope changes.</text></g>
+                    <g data-stage="2"><text x="65" y="216" fill="#aab8ff">Build</text><text x="65" y="243" fill="#fff">Connect a slider to the line.</text></g>
+                    <g data-stage="4"><text x="65" y="295" fill="#a1e3c6">Ready to share</text></g>
+                  </g>
+                  <g data-stage="3">
+                    <path d="M352 225H603M478 144V282" stroke="#b8c1dc" stroke-width="2"/>
+                    <path d="M365 259 590 192" stroke="#a6add3" stroke-width="2.5" stroke-dasharray="6 5"/>
+                    <path d="M388 306H564" stroke="#c9d1e9" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="462" cy="306" r="5" fill="#fff" stroke="#a6add3" stroke-width="2"/>
+                    <text class="math-label" x="575" y="313" font-size="20" fill="#364477">m</text>
+                  </g>
+                  <g data-stage="4">
+                    <path d="M394 272 562 178" stroke="#485ccc" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M462 306H508" stroke="#485ccc" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="508" cy="306" r="7" fill="#485ccc"/>
+                  </g>
+                </svg>
               </div><div class="project-body"><div class="project-top"><span>PROJECT 05 · GITHUB</span><span>↗</span></div><h3>More experiments</h3><p>Small tools, prototypes, and notes that document how I learn by building and how I turn repeated work into reusable systems.</p><div class="project-meta"><span>In progress</span><span class="project-cta">Browse GitHub ↗</span></div></div></a>
           </div>
         </section>
