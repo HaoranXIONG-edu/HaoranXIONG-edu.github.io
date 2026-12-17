@@ -24,6 +24,7 @@
     .project-motion::after{content:none}
     .project-motion svg{display:block;width:100%;height:100%}
     .teaching-skills{background:#e9ecfa}
+    .project-diagram.video-pipeline{background:#eaf2f6}
     .project-diagram.sketchpad{background:#f4f0e8}
     .project-diagram.aplus{background:#f2f4ea}
     .project-diagram.oneai{background:#f4eee8}
@@ -186,6 +187,59 @@
                 <div class="project-meta"><span>Teaching tools</span><span class="project-cta">Open project ↗</span></div>
               </div>
             </a>
+            <a class="project" href="https://github.com/HaoranXIONG-edu/math-video-pipeline" target="_blank" rel="noopener noreferrer">
+              <div class="project-visual project-diagram project-motion video-pipeline" aria-hidden="true">
+                <svg viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                  <defs>
+                    <pattern id="video-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+                      <path d="M22 0H0V22" fill="none" stroke="#e4eef4"/>
+                    </pattern>
+                  </defs>
+                  <rect x="26" y="28" width="628" height="344" rx="17" fill="#fbfdff" stroke="#c8d9e4" stroke-width="2"/>
+                  <text x="46" y="58" fill="#1b4d6b" font-size="18" font-weight="700">Paper-style math video</text>
+                  <rect x="46" y="74" width="328" height="220" rx="10" fill="#ffffff" stroke="#d9e6ee" stroke-width="1.5"/>
+                  <g data-stage="1">
+                    <text x="64" y="106" fill="#235c7d" font-size="15" font-weight="700">1. Understand</text>
+                    <path d="M64 122H214M64 138H182" stroke="#8fb3c9" stroke-width="3" stroke-linecap="round"/>
+                  </g>
+                  <g data-stage="2">
+                    <text x="64" y="170" fill="#235c7d" font-size="15" font-weight="700">2. Plan</text>
+                    <path d="M64 186H246" stroke="#c2d6e3" stroke-width="3" stroke-linecap="round"/>
+                  </g>
+                  <g data-stage="3">
+                    <text x="64" y="218" fill="#235c7d" font-size="15" font-weight="700">3. Execute</text>
+                    <path d="M64 234H230" stroke="#9ab8cb" stroke-width="3" stroke-linecap="round"/>
+                  </g>
+                  <g data-stage="4">
+                    <rect x="64" y="248" width="154" height="34" rx="7" fill="#e6f2f9" stroke="#98c4dc"/>
+                    <text class="math-label" x="141" y="270" text-anchor="middle" fill="#174c6b" font-size="17" font-weight="700">DF = PF</text>
+                  </g>
+                  <rect x="390" y="74" width="244" height="220" rx="10" fill="url(#video-grid)" stroke="#d9e6ee" stroke-width="1.5"/>
+                  <circle cx="512" cy="184" r="78" fill="none" stroke="#9ab7c9" stroke-width="2" stroke-dasharray="5 4"/>
+                  <path class="demo-triangle" pathLength="1" d="M446 226 578 142 548 242Z" fill="none" stroke="#1f5373" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+                  <path class="demo-altitude" pathLength="1" d="M446 226 548 242" stroke="#3047c7" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/>
+                  <g data-stage="2">
+                    <circle cx="548" cy="242" r="6" fill="#3047c7"/>
+                    <circle cx="548" cy="242" r="11" fill="none" stroke="#3047c7" stroke-opacity=".35" stroke-width="2"/>
+                  </g>
+                  <g data-stage="3" fill="none" stroke="#1f5373" stroke-width="2">
+                    <path d="M535 238l4-13 13 4"/>
+                  </g>
+                  <g class="math-label" fill="#173f59" font-size="17">
+                    <text x="431" y="232">D</text><text x="583" y="140">P</text><text x="554" y="260">F</text>
+                  </g>
+                  <rect x="46" y="308" width="588" height="44" rx="9" fill="#f1f6fa" stroke="#d5e2eb"/>
+                  <path d="M64 330h10l6-12 7 24 7-18 6 12 7-22 7 28 7-16 6 6h22l6-10 7 20 7-14 6 8 7-18 7 22 6-10h16" fill="none" stroke="#3047c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <text x="272" y="335" fill="#466378" font-size="14" font-weight="600">MLX Voice · Word-level sync</text>
+                </svg>
+              </div>
+              <div class="project-body">
+                <div class="project-top"><span>PROJECT 02 · VIDEO PIPELINE</span><span>↗</span></div>
+                <h3>Math Video Pipeline</h3>
+                <p>A paper-style math explanation video pipeline combining Polya four-step storyboards, synced vector geometry highlighting, word-level alignment, and local MLX voice cloning.</p>
+                <div class="project-meta"><span>Video automation</span><span class="project-cta">Open project ↗</span></div>
+              </div>
+            </a>
             <a class="project" href="https://github.com/HaoranXIONG-edu/sketchpad-mcp" target="_blank" rel="noopener noreferrer"><div class="project-visual project-diagram project-motion sketchpad" aria-hidden="true">
                 <svg viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" focusable="false">
                   <defs>
@@ -213,7 +267,7 @@
                     <g data-stage="3"><rect x="431" y="231" width="194" height="59" rx="9" fill="#e9edfd"/><text x="447" y="267" fill="#3147a7">BD ⟂ AC at D</text></g>
                   </g>
                 </svg>
-              </div><div class="project-body"><div class="project-top"><span>PROJECT 02 · PYTHON</span><span>↗</span></div><h3>Sketchpad MCP</h3><p>An MCP workflow for Windows Geometry Sketchpad 5.06, connecting natural-language instructions with editable geometry and classroom-ready operations.</p><div class="project-meta"><span>AI tools</span><span class="project-cta">Open project ↗</span></div></div></a>
+              </div><div class="project-body"><div class="project-top"><span>PROJECT 03 · PYTHON</span><span>↗</span></div><h3>Sketchpad MCP</h3><p>An MCP workflow for Windows Geometry Sketchpad 5.06, connecting natural-language instructions with editable geometry and classroom-ready operations.</p><div class="project-meta"><span>AI tools</span><span class="project-cta">Open project ↗</span></div></div></a>
             <a class="project" href="https://www.aplusedu.top" target="_blank" rel="noopener noreferrer"><div class="project-visual project-diagram project-motion aplus" aria-hidden="true">
                 <svg viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" focusable="false">
                   <rect x="26" y="32" width="628" height="336" rx="17" fill="#fafcf5" stroke="#c8d4b9" stroke-width="2"/>
@@ -245,7 +299,7 @@
                     <text x="470" y="307" fill="#385431" font-size="15">Check it on the graph.</text>
                   </g>
                 </svg>
-              </div><div class="project-body"><div class="project-top"><span>PROJECT 03 · WEB PLATFORM</span><span>↗</span></div><h3>A Plus Mathematics</h3><p>An education platform and daily-task system for organizing practice, explanations, and reusable mathematics learning resources.</p><div class="project-meta"><span>Education</span><span class="project-cta">Visit platform ↗</span></div></div></a>
+              </div><div class="project-body"><div class="project-top"><span>PROJECT 04 · WEB PLATFORM</span><span>↗</span></div><h3>A Plus Mathematics</h3><p>An education platform and daily-task system for organizing practice, explanations, and reusable mathematics learning resources.</p><div class="project-meta"><span>Education</span><span class="project-cta">Visit platform ↗</span></div></div></a>
             <a class="project" href="https://www.peiyuzhineng.com/" target="_blank" rel="noopener noreferrer"><div class="project-visual project-diagram project-motion oneai" aria-hidden="true">
                 <svg viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" focusable="false">
                   <rect x="26" y="28" width="628" height="344" rx="17" fill="#fffaf6" stroke="#e1cfc2" stroke-width="2"/>
@@ -275,7 +329,7 @@
                     <text x="328" y="319" font-size="17">Now state the minimum: f(3) = −4.</text>
                   </g>
                 </svg>
-              </div><div class="project-body"><div class="project-top"><span>PROJECT 04 · CONTRIBUTOR</span><span>↗</span></div><h3>OneAI</h3><p>Contributing to an AI education product that helps teachers create, review, and improve learning materials while keeping people in the decision seat.</p><div class="project-meta"><span>AI education</span><span class="project-cta">Visit OneAI ↗</span></div></div></a>
+              </div><div class="project-body"><div class="project-top"><span>PROJECT 05 · CONTRIBUTOR</span><span>↗</span></div><h3>OneAI</h3><p>Contributing to an AI education product that helps teachers create, review, and improve learning materials while keeping people in the decision seat.</p><div class="project-meta"><span>AI education</span><span class="project-cta">Visit OneAI ↗</span></div></div></a>
             <a class="project" href="https://github.com/HaoranXIONG-edu" target="_blank" rel="noopener noreferrer"><div class="project-visual project-diagram project-motion experiments" aria-hidden="true">
                 <svg viewBox="0 0 680 400" xmlns="http://www.w3.org/2000/svg" focusable="false">
                   <rect x="26" y="29" width="628" height="342" rx="17" fill="#f7f8fd" stroke="#cfd4e5" stroke-width="2"/>
@@ -301,7 +355,7 @@
                     <circle cx="508" cy="306" r="7" fill="#485ccc"/>
                   </g>
                 </svg>
-              </div><div class="project-body"><div class="project-top"><span>PROJECT 05 · GITHUB</span><span>↗</span></div><h3>More experiments</h3><p>Small tools, prototypes, and notes that document how I learn by building and how I turn repeated work into reusable systems.</p><div class="project-meta"><span>In progress</span><span class="project-cta">Browse GitHub ↗</span></div></div></a>
+              </div><div class="project-body"><div class="project-top"><span>PROJECT 06 · GITHUB</span><span>↗</span></div><h3>More experiments</h3><p>Small tools, prototypes, and notes that document how I learn by building and how I turn repeated work into reusable systems.</p><div class="project-meta"><span>In progress</span><span class="project-cta">Browse GitHub ↗</span></div></div></a>
           </div>
         </section>
         <section id="contact" aria-labelledby="contact-title"><div class="contact"><div><h2 id="contact-title">Have an idea? Say hello.</h2><p>I enjoy conversations about AI, education, data, and the small details that make a tool genuinely useful.</p></div><a class="contact-card" href="mailto:118020457@link.cuhk.edu.cn"><span><small>EMAIL</small><strong>118020457@link.cuhk.edu.cn</strong></span><span class="arrow" aria-hidden="true">↗</span></a></div></section>
